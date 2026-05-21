@@ -1,0 +1,19 @@
+[project]
+name = "cruce-universal"
+version = "1.0.0"
+description = "Cruce universal de textos contra catálogo usando reglas, códigos y fuzzy matching."
+requires-python = ">=3.10"
+dependencies = [
+  "pandas>=2.0.0",
+  "openpyxl>=3.1.0",
+  "thefuzz>=0.22.0",
+  "python-Levenshtein>=0.25.0",
+  "xlwings>=0.30.0"
+]
+
+[project.scripts]
+cruce-universal = "cruce_universal.main:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
